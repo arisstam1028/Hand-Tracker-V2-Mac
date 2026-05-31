@@ -16,7 +16,12 @@ a = Analysis(
         (str(project_root / "PRIVACY.md"), "."),
         (str(project_root / "THIRD_PARTY_NOTICES.md"), "."),
     ],
-    hiddenimports=[],
+    hiddenimports=[
+    "mediapipe",
+    "mediapipe.tasks",
+    "mediapipe.tasks.python",
+    "mediapipe.tasks.python.vision",
+    "mediapipe.tasks.c",],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
