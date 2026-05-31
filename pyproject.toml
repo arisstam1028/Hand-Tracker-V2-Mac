@@ -1,0 +1,18 @@
+[project]
+name = "hand-tracker-v2"
+version = "0.1.0"
+description = "Windows hand gesture control app using webcam hand tracking."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "opencv-python==4.13.0.92",
+    "mediapipe==0.10.35",
+    "pyautogui==0.9.54",
+]
+
+[project.scripts]
+hand-tracker-v2 = "hand_tracker.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
